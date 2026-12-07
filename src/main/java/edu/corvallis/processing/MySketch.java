@@ -37,6 +37,14 @@ public class MySketch extends ProcessingSketch {
         noStroke();
         fill(255);
         rect(400, 80, c.getSize(), c.getSize());
+        for (int i =0; i<=3; i++)
+        {
+            int x = 0;
+            x += 1;
+            c.setY(x);
+            this.drawConfetti(c);
+        }
+        c.fall();
     } // end drawConfetti method
 
     // Click to give the piece a new random size (uses the setter)
