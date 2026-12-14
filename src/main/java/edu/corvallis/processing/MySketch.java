@@ -37,13 +37,13 @@ public class MySketch extends ProcessingSketch {
         noStroke();
         fill(c.getR(), c.getG(), c.getB());
         rect(c.getX(), c.getY(), c.getSize(), c.getSize());
-        for (int i =0; i<=3; i++)
-        {
-            int x = 0;
-            x += 1;
-            c.setY(x);
+        // for (int i =0; i<=3; i++)
+        // {
+        //     int x = 0;
+        //     x += 1;
+        //     c.setY(x);
             
-        }
+        // }
         
     } // end drawConfetti method
 

@@ -77,7 +77,8 @@ public class Confetti {
     // TODO: Add a fall() method that moves this piece down the screen
     public void fall()
     {
-        y += speed;
+        this.y += speed;
+        System.out.println(speed + " : " + this.y);
         if (y > 600)
         {
             y = -size;
