@@ -14,7 +14,7 @@ public class MySketch extends ProcessingSketch {
     public void setup() {
         textAlign(CENTER, CENTER);
 
-        piece = new Confetti();
+        piece = new Confetti(20, 10, 300, 20,  300, 200, 100);
     }
 
     @Override
