@@ -66,14 +66,22 @@ public class Confetti {
     {
         return r;
     }
+    public int getG()
+    {
+        return g;
+    }
+    public int getB()
+    {
+        return b;
+    }
     // TODO: Add a fall() method that moves this piece down the screen
     public void fall()
     {
-        
-        for (int i = 10; i<=200; i++)
+        y += speed;
+        if (y > 600)
         {
-            this.setY(i);
-            
+            y = -size;
+            x = (int) (Math.random() * 800);
         }
     }
 } // end Confetti class

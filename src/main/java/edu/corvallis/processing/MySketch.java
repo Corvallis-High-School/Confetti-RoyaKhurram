@@ -25,7 +25,7 @@ public class MySketch extends ProcessingSketch {
         drawSideBuildings();
         drawBillboards();
         drawCenterBuilding();
-
+        piece.fall();
         drawConfetti(piece);
     }
 
@@ -35,16 +35,16 @@ public class MySketch extends ProcessingSketch {
     // TODO: Once Confetti knows its own x, y, and color, use its getters here.
     public void drawConfetti(Confetti c) {
         noStroke();
-        fill(255);
-        rect(400, 80, c.getSize(), c.getSize());
+        fill(c.getR(); c.getG(), c.getB());
+        rect(c.getX(), c.getY(), c.getSize(), c.getSize());
         for (int i =0; i<=3; i++)
         {
             int x = 0;
             x += 1;
             c.setY(x);
-            this.drawConfetti(c);
+            
         }
-        c.fall();
+        
     } // end drawConfetti method
 
     // Click to give the piece a new random size (uses the setter)
